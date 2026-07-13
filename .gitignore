@@ -1,0 +1,7 @@
+*.py[cod]
+*.secret
+.env
+.idea/
+__pycache__/
+config.json
+config.local.json

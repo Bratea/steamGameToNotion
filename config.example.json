@@ -1,0 +1,6 @@
+{
+  "steam_api_key": "在 .env 中配置，不要把真实密钥提交到仓库",
+  "steam_id": "你的 17 位 Steam ID",
+  "notion_token": "在 .env 中配置，不要把真实令牌提交到仓库",
+  "notion_database_id": "你的 Notion 数据库 ID"
+}
